@@ -1,0 +1,92 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animerulz.co.in&sz=%size%",
+        "fileHash": "sha256-4670cf873849c7acc42f4f8a0fe32f4a5a93c4b9fdc62f826a018cd60587681d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/voidece/kyren-repo",
+        "fileSize": 101145,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "voidece"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 3,
+        "internalName": "Animerulz",
+        "description": "Anime series and movies in English, Hindi, and multi-audio (Sub & Dub)",
+        "url": "https://raw.githubusercontent.com/voidece/kyren-repo/builds/Animerulz.cs3",
+        "name": "Animerulz"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=miruro.cx&sz=%size%",
+        "fileHash": "sha256-0ff42996ff58082c795e29bdef726212d5918b625775fe983f412866cbe8f5b6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/voidece/kyren-repo",
+        "fileSize": 93438,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "voidece"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 4,
+        "internalName": "Miruro",
+        "description": "Anime series, movies, and OVAs in Sub & Dub",
+        "url": "https://raw.githubusercontent.com/voidece/kyren-repo/builds/Miruro.cs3",
+        "name": "Miruro"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=themoviebox.xyz&sz=%size%",
+        "fileHash": "sha256-d0f315fb1f7a5fb6102ed8ee830f7376af497788312f30e47f1f5431727783c8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/voidece/kyren-repo",
+        "fileSize": 83070,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "voidece"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 3,
+        "internalName": "MovieBox",
+        "description": "Movies, TV series, and anime up to 4K with multi-audio dubs",
+        "url": "https://raw.githubusercontent.com/voidece/kyren-repo/builds/MovieBox.cs3",
+        "name": "MovieBox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=toonworld4all.me&sz=%size%",
+        "fileHash": "sha256-c4d3f8acb186d9c0ae937e66f4d30b4ee3a52ca9ecc0134d5c6d02a4bd3a3524",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/voidece/kyren-repo",
+        "fileSize": 116496,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "voidece"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 3,
+        "internalName": "ToonWorld4All",
+        "description": "Hindi and multi-audio anime, cartoons and movies",
+        "url": "https://raw.githubusercontent.com/voidece/kyren-repo/builds/ToonWorld4All.cs3",
+        "name": "ToonWorld4All"
+    }
+]
