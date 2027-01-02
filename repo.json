@@ -1,0 +1,9 @@
+{
+  "iconUrl": "https://avatars.githubusercontent.com/u/254280517?v=4",
+  "name": "Kyren Repo",
+  "description": "Anime extensions for Cloudstream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/voidece/kyren-repo/builds/plugins.json"
+  ]
+}
